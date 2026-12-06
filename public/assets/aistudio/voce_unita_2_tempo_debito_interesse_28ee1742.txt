@@ -1,0 +1,89 @@
+Le ghiande. Guida narrativa all'economia, alla finanza e ai mercati.
+
+Unità due. Tempo, debito e interesse composto.
+
+Modulo quattro. La finanza: il prezzo del tempo e del rischio.
+
+Le ghiande sono i soldi. D'autunno si raccolgono, d'inverno si consumano. Tutta la finanza nasce da qui: qualcuno ha ghiande oggi, qualcun altro ne avrà bisogno tra sei mesi. Prestare significa rinunciare a qualcosa di certo per qualcosa di incerto, e l'interesse è il prezzo di quella rinuncia.
+
+La comunità di scoiattoli vive intorno a una grande quercia. Per non farsi portare via le provviste dal torrente serve una diga di rami, che costa mille ghiande di lavoro. Nessuno scoiattolo le ha da solo. Chi ne possiede trecento non può darle tutte, perché a gennaio la dispensa deve restare piena.
+
+Il capo della comunità propone un patto: prestatemi cento ghiande a testa, e vi firmo una ricevuta. Ogni anno vi darò due ghiande in più, e tra dieci anni vi restituirò le cento che mi avete dato. La ricevuta non è magia: è una promessa scritta, con una data e un prezzo.
+
+Conviene a entrambi. Chi presta rinuncia a cento ghiande oggi e ne riceve centodue in un anno, senza rischiare la fame, perché ne conserva altre duecento. Chi prende in prestito ottiene subito la diga. L'interesse esiste perché le due parti hanno bisogni opposti nello stesso momento.
+
+Poi la ricevuta passa di mano. Uno scoiattolo vuole comprare una noce e non ha ghiande a portata di zampa: offre la ricevuta. Finché tutti si fidano di chi ha firmato, la ricevuta circola quasi come denaro. Qui, la fiducia è la vera valuta.
+
+Arriva un anno difficile. Qualcuno ha urgente bisogno di ghiande e vende la sua ricevuta, ma nessuno paga cento: ne offrono ottantacinque. Chi compra a ottantacinque una promessa da cento guadagna di più, perché alla scadenza incassa quindici ghiande in più di quelle che ha speso. Il prezzo del titolo è sceso, il rendimento è salito: sono la stessa cosa, vista da due lati.
+
+E ci sono due modi di perdere. Se il capo ha promesso più di quanto potrà restituire, le ricevute perdono valore di colpo: è il default. Se invece le noci scarseggiano e i prezzi raddoppiano, le cento ghiande restituite comprano la metà di prima. Il danno è più silenzioso: hai riavuto le tue ghiande, ma non il loro potere d'acquisto.
+
+Nel mondo reale, le ricevute sono le obbligazioni, e quelle dello Stato si chiamano titoli di Stato.
+
+Di norma, un titolo a dieci anni rende più di uno a due anni, perché immobilizzi il capitale più a lungo. Ogni tanto le curve si invertono, come è successo ai titoli americani e tedeschi tra il duemilaventidue e il duemilaventiquattro.
+
+E l'Italia paga più della Germania sulla stessa scadenza: la differenza si chiama spread. Nel novembre del duemilaundici toccò punte oltre i cinquecentocinquanta punti base. A inizio dicembre duemilaventisei è intorno a cento. Non è un'opinione: è il prezzo che il mercato chiede per prestare a Roma invece che a Berlino.
+
+Lo Stato è un debitore diverso da tutti gli altri. Può tassare, e non chiude mai i battenti. Gli Stati con moneta propria possono anche farsela creare dalla banca centrale. L'Italia, che usa l'euro, no: non controlla la moneta in cui ha i debiti. Per questo il suo rischio è basso, ma non nullo.
+
+La Russia ha fatto default nel millenovecentonovantotto. L'Argentina nel duemilauno. La Grecia, nel duemiladodici, ha ristrutturato il debito, tagliando il valore dei titoli di circa il cinquantatré per cento. Chi presta allo Stato non scommette sul fallimento: scommette sul prezzo.
+
+Attenzione a non confondere deficit e debito. Il deficit è il disavanzo di un singolo anno. Il debito è lo stock accumulato nel tempo.
+
+L'Italia ha un debito di circa tremiladuecentodieci miliardi di euro, a settembre duemilaventisei, pari al centotrentasei virgola sette per cento del PIL a fine duemilaventicinque. Nel duemilaventicinque ha pagato circa ottantasette miliardi di soli interessi, il tre virgola otto per cento del PIL: una cifra paragonabile a quanto spende per tutta l'istruzione. Ecco perché il rendimento dei titoli conta anche per chi non ne compra nemmeno uno.
+
+E conta chi tiene quel debito. Oltre un terzo è in mano a investitori non residenti: il trentasei virgola tre per cento ad agosto duemilaventisei, secondo la Banca d'Italia. Se all'improvviso vogliono vendere, i prezzi scendono e i rendimenti salgono, e finanziare lo Stato costa di più proprio quando l'economia è debole.
+
+A parità di entrate, ogni miliardo in più di interessi è un miliardo in meno per scuole, ospedali o riduzione delle tasse.
+
+In sintesi: un'obbligazione è una promessa di pagamento futura, il cui prezzo e rendimento si muovono in direzioni opposte. E la fiducia nella solvibilità dell'emittente determina il premio per il rischio: lo spread.
+
+Domanda per te. Se sul mercato il prezzo di un titolo di Stato già emesso scende da cento a ottantacinque, cosa succede al rendimento per chi lo compra oggi?
+
+Pensaci un attimo.
+
+La risposta: il rendimento sale, perché si paga meno oggi per incassare comunque cento a scadenza.
+
+Modulo cinque. Interesse composto, tasso di crescita annuo e crisi economiche.
+
+Le ghiande sono i soldi, e le ghiande possono piantare alberi.
+
+Due giovani scoiattoli mettono da parte duecento ghiande ciascuno, in due boschi vicini che offrono entrambi un interesse del sette per cento l'anno.
+
+Il primo, ogni autunno, ritira le quattordici ghiande di interesse e le consuma, lasciando sempre e solo le duecento originali a lavorare. Dopo vent'anni avrà ritirato duecentottanta ghiande di interessi, più le duecento iniziali: quattrocentottanta in tutto. È l'interesse semplice.
+
+Il secondo non tocca nulla. Lascia le quattordici ghiande del primo anno nella dispensa, così l'anno dopo il sette per cento matura su duecentoquattordici ghiande. Anno dopo anno, le ghiande generano altre ghiande, e al ventesimo anno si ritrova con circa settecentosettantaquattro ghiande, invece di quattrocentottanta. È l'interesse composto.
+
+Cento ghiande al sette per cento raddoppiano in circa dieci anni. È la regola del settantadue: dividi settantadue per il tasso, e ottieni gli anni necessari per raddoppiare. Un calcolo a mente che funziona sorprendentemente bene.
+
+Ora immagina uno scoiattolo che parte con cento ghiande. Il primo anno guadagna il dieci per cento, e arriva a centodieci. Il secondo anno perde il dieci per cento, e scende a novantanove. Il terzo anno guadagna il trenta per cento, e chiude a circa centoventinove.
+
+La media dei tre tassi è dieci per cento. Ma applicare il dieci per cento per tre anni darebbe centotrentatré, non centoventinove. Dopo una perdita del dieci per cento serve un guadagno dell'undici virgola uno per cento, solo per tornare al punto di partenza. I rendimenti si moltiplicano, non si sommano.
+
+Nel mondo reale, nell'interesse semplice gli interessi si calcolano solo sul capitale iniziale: il valore dopo un certo numero di anni è il capitale, per uno più il tasso moltiplicato per il tempo. Nell'interesse composto ogni interesse viene reinvestito, e la crescita è esponenziale: il valore è il capitale, per uno più il tasso, elevato al numero di anni.
+
+Ma quello che conta davvero è il rendimento reale, al netto dell'inflazione. Si calcola dividendo uno più il tasso per uno più l'inflazione, e sottraendo uno. Un Bot al tre per cento, con inflazione al quattro, fa perdere circa l'uno per cento di potere d'acquisto ogni anno.
+
+Per misurare la velocità media di una crescita irregolare si usa il C A G R, il tasso di crescita annuo composto: il rapporto tra valore finale e valore iniziale, elevato a uno diviso il numero di anni, meno uno. Un investimento che fa più cinquanta per cento e poi meno cinquanta chiude a settantacinque, non a cento. La media aritmetica dice zero. Il C A G R dice meno tredici virgola quattro per cento all'anno.
+
+Le grandi azioni americane hanno reso circa il dieci per cento annuo nominale dal millenovecentoventisei, tra il sei e il sette per cento in termini reali, con i dividendi reinvestiti. Ma quasi nessun decennio, preso da solo, somiglia a quella media. E il C A G R misura la velocità, non il rischio: due investimenti con lo stesso C A G R possono avere perdite massime molto diverse.
+
+E le crisi. Per convenzione pratica, si parla di recessione dopo almeno due trimestri consecutivi di contrazione del PIL reale. Le datazioni ufficiali, però, sono affidate al N B E R negli Stati Uniti e al C E P R in Europa, che valutano più indicatori. Una depressione, invece, è una caduta eccezionalmente profonda e pluriennale.
+
+Nella Grande Recessione del duemilaotto, duemilanove, l'economia americana arretrò per quattro trimestri, e quella europea conobbe una doppia recessione: nel duemilaotto, duemilanove e poi nel duemilaundici, duemilatredici.
+
+Durante la Grande Depressione, tra il millenovecentoventinove e il millenovecentotrentatré, il PIL reale americano crollò di circa il ventisei per cento. La disoccupazione toccò circa il venticinque per cento nel millenovecentotrentatré, e restò sopra il venti per cento per diversi anni.
+
+L'interesse composto lavora a tuo favore nei piani di lungo periodo: un solo punto percentuale di costi in più, o di rendimento in meno, su trent'anni riduce il capitale finale di circa un quarto. E lavora contro di te sui debiti a tassi elevati, come le carte rateali al diciotto, ventidue per cento di taeg.
+
+Quando valuti un prestito, guarda il taeg, che include tutte le spese. Quando valuti un investimento, guarda il rendimento reale, al netto di costi e tasse.
+
+In sintesi: nel lungo periodo, l'interesse composto e la media geometrica governano la crescita dei capitali e dei debiti. Conta sempre il rendimento reale, al netto dell'inflazione. E, per convenzione, due trimestri consecutivi di PIL reale negativo segnano una recessione.
+
+Domanda per te. Un capitale passa da cento a centocinquanta, e poi da centocinquanta a settantacinque. Perché la media aritmetica, zero per cento, è fuorviante?
+
+Pensaci un attimo.
+
+La risposta: perché i rendimenti si moltiplicano. Per recuperare un meno cinquanta per cento serve un più cento per cento, e il C A G R è meno tredici virgola quattro per cento all'anno.
+
+Fine dell'unità due.

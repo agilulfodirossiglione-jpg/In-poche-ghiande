@@ -1,0 +1,6 @@
+{
+  "name": "In Poche Ghiande",
+  "description": "App didattica di economia, finanza e statistica raccontata con ghiande e scoiattoli lungo un percorso a punti con simulatori interattivi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

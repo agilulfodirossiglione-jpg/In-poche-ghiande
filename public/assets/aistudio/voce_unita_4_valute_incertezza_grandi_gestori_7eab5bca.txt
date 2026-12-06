@@ -1,0 +1,115 @@
+Le ghiande. Guida narrativa all'economia, alla finanza e ai mercati.
+
+Unità quattro. Valute, incertezza e grandi gestori.
+
+Modulo otto. Tasso di cambio e bilancia commerciale.
+
+Le ghiande sono i soldi, ma non tutte le ghiande sono uguali. Quelle di quercia vengono dalla Foresta Alta, quelle di faggio dalla Foresta Bassa. Due foreste, due monete, un ponte di corde in mezzo. Il valore di una moneta non dipende da quanto è buona la ghianda, ma da quanto è richiesta, e da quanto ci si fida di chi la emette.
+
+Per avere una ghianda di faggio servono tre ghiande di quercia. Quel tre è il tasso di cambio: quante delle mie ghiande servono per una delle tue. Non è un numero stabile: è un prezzo che si forma ogni giorno. Nella Foresta Bassa una noce costa una ghianda di faggio, quindi per uno scoiattolo dell'Alta costa tre ghiande di quercia.
+
+Arriva un inverno durissimo nella Foresta Alta, e le noci della Bassa, più resistenti, diventano ambite. Per comprarle serve il faggio, quindi tutti offrono ghiande di quercia in cambio di ghiande di faggio. La quercia si indebolisce: per ogni ghianda di faggio ne servono quattro invece di tre.
+
+Chi importa noci dalla Bassa nell'Alta paga il trentatré per cento in più, senza che il prezzo in faggio sia cambiato di un grammo. Ci perde anche chi vende dalla Bassa verso l'Alta, perché viste da lassù le sue noci costano di più, e se ne comprano meno. Ci guadagna chi vende dall'Alta verso la Bassa: le sue merci, pagate in faggio, ora costano meno ai compratori della Bassa, che ne comprano di più.
+
+Poi l'arbitraggio. Lungo il fiume ci sono due ponti. Al primo, una ghianda di faggio costa tre di quercia. Al secondo, due e mezzo. Qualcuno compra faggio dove costa meno e lo rivende dove costa di più, finché la differenza sparisce. È così che funzionano i mercati valutari: migliaia di operatori che chiudono ogni scarto in frazioni di secondo.
+
+E le riserve. La Grande Quercia tiene sacchi di ghiande di entrambe le foreste. Quando il prezzo del ponte impazzisce, compra o vende per attenuare le oscillazioni. Sono le riserve valutarie: la scorta che serve a non subire passivamente il capriccio del mercato.
+
+Nel mondo reale, il cambio è un prezzo, non un decreto. Si muove con tre forze continue.
+
+Il commercio: chi compra all'estero deve procurarsi valuta estera.
+
+I flussi di capitale: chi investe sposta i capitali dove i tassi e i rendimenti attesi sono più alti.
+
+E le aspettative.
+
+Un tasso d'interesse più alto tende ad attrarre capitali e a rafforzare la moneta. Nel duemilaventidue la banca centrale americana ha alzato i tassi molto prima della Banca Centrale Europea, e il dollaro è salito ai massimi da vent'anni.
+
+I numeri. Nel luglio duemilaventidue l'euro è sceso sotto il dollaro per la prima volta in vent'anni, fino a zero virgola novecentonovantacinque. Nel luglio duemilaotto valeva uno virgola sessanta. In quattordici anni l'euro ha perso circa il trentotto per cento sul dollaro, che a sua volta si è apprezzato di circa il sessanta per cento sull'euro. Nessuna azienda che esporta o importa può ignorarlo.
+
+La legge del prezzo unico: se la stessa noce costa tre ghiande in una foresta e cinque nell'altra, qualcuno la compra dove costa meno. Per i beni commerciabili, nel lungo periodo i prezzi tendono ad allinearsi, anche se lentamente e solo in parte. È lo stesso principio che sta alla base della parità dei poteri d'acquisto.
+
+Le crisi valutarie sono crisi di fiducia. Nel millenovecentonovantasette il baht thailandese perse circa metà del suo valore in pochi mesi, e trascinò con sé mezza Asia. La Thailandia aveva speso gran parte delle sue riserve per difendere il cambio, e non bastarono.
+
+Ora benzina, export e turismo. Il petrolio si paga in dollari. Il gas europeo è quotato in euro, ma il gas naturale liquefatto e molti contratti seguono il dollaro e il petrolio. Se l'euro perde il dieci per cento sul dollaro, il petrolio importato costa circa l'undici per cento in più, in euro. Alla pompa te ne accorgi in pochi giorni, in bolletta dopo qualche mese.
+
+Al contrario, un euro debole aiuta le vendite all'estero: moda, meccanica e agroalimentare diventano più competitive, e viaggiare in Italia costa meno ai turisti stranieri. E negli acquisti online o in vacanza l'effetto è diretto: mille euro valgono mille e cinquanta dollari con il cambio a uno virgola zero cinque, e milleduecento con il cambio a uno virgola venti.
+
+In sintesi: il tasso di cambio è determinato da commercio, flussi di capitali e tassi d'interesse. Una valuta più debole favorisce export e turismo, ma rende più care le importazioni energetiche.
+
+Domanda per te. Se l'euro si indebolisce rispetto al dollaro, passando per esempio da uno virgola venti a uno virgola zero cinque, qual è l'effetto immediato sull'economia italiana?
+
+Pensaci un attimo.
+
+La risposta: aumenta in euro il costo del petrolio pagato in dollari, mentre export e turismo diventano più competitivi.
+
+Modulo nove. Previsione: intervalli, cono di incertezza e cambi di regime.
+
+Le ghiande sono i soldi. Prevedere quante ne serviranno a gennaio è la decisione economica più importante che uno scoiattolo prende, e la più incerta.
+
+Uno scoiattolo anziano annota da vent'anni tre cose: quanti giorni di gelo, quante ghiande raccolte, quante foglie sono cadute a settembre. Non sa bene cosa farsene, finché un inverno non gli manca il cibo. Rileggendo il quaderno, vede un legame: più foglie cadute presto, più freddo a gennaio. Non è una legge di natura. È una regolarità statistica: succede spesso, non sempre.
+
+Con i dati di quest'anno, stima che serviranno ottocento ghiande. Ma non dice ottocento: dice tra settecento e novecentocinquanta, con il novanta per cento di probabilità. Un numero senza intervallo è una bugia elegante.
+
+A novembre, prevedere il freddo di dicembre è facile: il cono è stretto, sai quasi tutto. Prevedere quello di marzo è molto più difficile: il cono è larghissimo, può succedere di tutto. Più ti allontani, più l'incertezza cresce. Non è un difetto del metodo: è la struttura del futuro.
+
+Poi arriva un gelo mai registrato in vent'anni, e il modello sbaglia di trecento ghiande. Non perché il quaderno fosse scritto male, ma perché il mondo è cambiato. Il passato non garantisce il futuro: è il limite strutturale della previsione.
+
+E lo scoiattolo non prevede per sport. Decide quante ghiande conservare, se costruire una seconda tana, se vendere il surplus. La previsione serve a decidere meglio, non a indovinare. Chi la tratta come una scommessa la usa male.
+
+Nel mondo reale, una previsione è un intervallo, non un numero. La Banca Centrale Europea pubblica stime di inflazione e crescita con margini espliciti, e la Banca d'Inghilterra disegna dal millenovecentonovantasei il celebre fan chart, il grafico a ventaglio. Chi comunica solo la cifra centrale vende una certezza che non ha.
+
+Gli errori sono la prova del metodo. Nell'ottobre duemilasette il Fondo Monetario Internazionale prevedeva, per il duemilaotto, una crescita mondiale del quattro virgola otto per cento. Poi arrivò la crisi finanziaria, e le stime furono riviste più volte in pochi mesi. E nel gennaio duemilaventi, nei modelli macroeconomici in uso non c'era posto per una pandemia globale.
+
+I modelli si rompono quando cambia il regime. Un modello stimato su vent'anni di prezzi stabili sbaglia di molto quando arriva un'inflazione a due cifre. Non è statistica fatta male: sono le relazioni strutturali a essere cambiate. Per questo si verifica sempre come un modello si comporta fuori dal campione, cioè su dati che non ha mai visto.
+
+L'overfitting è il nemico. Un modello con troppi parametri descrive alla perfezione il passato e sbaglia il futuro, perché ha imparato anche il rumore casuale dei dati storici. La regola è semplice: meno parametri, più dati, e sempre una prova su dati mai visti.
+
+E nella vita reale? La banca centrale decide guardando le previsioni di inflazione: se le stime salgono, i tassi tendono a salire, e con loro la rata di un mutuo variabile. Un'azienda che prevede una domanda in calo rimanda assunzioni e scorte mesi prima che la crisi appaia sui giornali. E sui mercati finanziari, il prezzo di un'azione incorpora già una previsione collettiva: comprare significa avere un'aspettativa diversa da quella del mercato, e avere ragione prima degli altri.
+
+In sintesi: le previsioni economiche sono intervalli di probabilità, che si allargano con l'orizzonte temporale. Servono a gestire il rischio delle decisioni, non a indovinare un numero esatto.
+
+Domanda per te. Perché un modello economico con moltissimi parametri, che spiega il novantanove per cento dei dati passati, rischia di fallire nel futuro?
+
+Pensaci un attimo.
+
+La risposta: per overfitting. Ha memorizzato anche il rumore casuale del passato, e non solo le relazioni di fondo.
+
+Modulo dieci. Grandi gestori e investimenti passivi: il caso BlackRock.
+
+Le ghiande sono i soldi. Ma qui il protagonista non possiede ghiande: tiene il registro di quelle di tutti gli altri, e lo fa per milioni di scoiattoli contemporaneamente.
+
+Nella foresta grande, nessuno scoiattolo sa dove mettere al sicuro le ghiande. Sotterrarle vicino alla tana è rischioso: le querce si ammalano, le noci vanno a male, il clima cambia. Serve qualcuno che sappia dove metterle e quando spostarle.
+
+Arriva un'organizzazione che propone: affidateci le ghiande, le conserviamo, le facciamo fruttare, e ci teniamo una piccola parte come compenso. Nessuno è obbligato: chi non si fida continua a tenerle sotto terra.
+
+Ma il guardiano non è il padrone. Le ghiande restano di chi le ha affidate. Il guardiano decide dove metterle e come farle crescere, non di chi sono. Se un cliente ritira, il guardiano vende la sua parte: è un amministratore, non un proprietario.
+
+Con le ghiande di diecimila scoiattoli, il guardiano compra intere querce. Il singolo non potrebbe mai: gli servirebbe una fortuna. Insieme possono. Il fondo di investimento è esattamente questo: la scala che il singolo non ha.
+
+Il guardiano costruisce anche una mappa enorme di tutte le tane della foresta, aggiornata in tempo reale: dove il rischio è alto, dove le ghiande si conservano meglio, cosa succede se piove troppo. Nessun singolo scoiattolo ha uno strumento simile.
+
+E poi c'è il voto. Chi possiede ghiande di una quercia vota su come gestirla. Il guardiano vota per conto di milioni di scoiattoli, spesso senza possedere una singola ghianda. Non è il padrone della foresta, ma è la voce che si sente di più nelle assemblee.
+
+Nel mondo reale, la scala è la vera notizia. A fine settembre duemilaventisei BlackRock gestiva circa quindicimilacinquecento miliardi di dollari, più del PIL di qualsiasi Paese, tranne Stati Uniti e Cina. Non è ricchezza sua: è denaro di milioni di risparmiatori e di fondi pensione, gestito su mandato.
+
+Il passivo ha superato l'attivo. Negli azionari americani, i fondi indicizzati hanno superato quelli a gestione attiva già nel duemiladiciannove. Sull'insieme dei fondi americani, fondi comuni ed E T F, il sorpasso è arrivato tra la fine del duemilaventitré e l'inizio del duemilaventiquattro. In Europa, i fondi attivi restano ancora largamente maggioritari. Sempre più risparmio compra tutto il mercato invece di scegliere singoli titoli: e cambia chi decide i prezzi.
+
+Tre nomi, un quinto del mercato. BlackRock, Vanguard e State Street, insieme, detengono circa un quinto delle grandi società americane. Non è un monopolio, ma è una concentrazione di voti con pochi precedenti nella storia del capitalismo.
+
+Il conflitto è strutturale. Chi gestisce fondi che votano nelle assemblee di una società, e magari ne gestisce anche i fondi pensione, o le vende servizi tecnologici di analisi del rischio, ha un doppio cappello. Le autorità di vigilanza, la S E C negli Stati Uniti e la Consob in Italia, impongono obblighi stringenti di trasparenza sui conflitti di interesse.
+
+Infine, costi e rischio sistemico. Un E T F costa tra lo zero virgola zero cinque e lo zero virgola trenta per cento all'anno. Un fondo attivo, tra l'uno e il due per cento. Come abbiamo visto con l'interesse composto, un punto percentuale di costi in più su trent'anni si mangia circa un quarto del capitale finale.
+
+E quando molti risparmiatori comprano lo stesso paniere, i prezzi tendono a muoversi insieme. Nel marzo duemilaventi la corsa al contante fece cadere quasi tutto, anche titoli solidi. Un indice, infatti, replica il mercato così com'è, con i suoi crolli.
+
+In sintesi: i grandi gestori non possiedono i capitali che amministrano. Ma la scala dei fondi indicizzati riduce drasticamente i costi per il risparmiatore, e concentra un enorme potere di voto nelle assemblee societarie.
+
+Domanda per te. Cosa significa che BlackRock gestisce circa quindicimilacinquecento miliardi di dollari di patrimoni?
+
+Pensaci un attimo.
+
+La risposta: che è denaro dei clienti, amministrato su mandato, anche se il gestore può votare nelle assemblee.
+
+Fine dell'unità quattro. Fine del corso. Alla prossima ghianda.

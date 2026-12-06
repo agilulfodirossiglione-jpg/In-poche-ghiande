@@ -1,0 +1,111 @@
+Le ghiande. Guida narrativa all'economia, alla finanza e ai mercati.
+
+Unità uno. Le fondamenta del bosco.
+
+Modulo uno. Il PIL e la formula Y.
+
+Le ghiande sono i soldi. Ma prima di contarle, bisogna capire cosa produce davvero una comunità.
+
+Immagina il Grande Bosco alla fine dell'autunno. Durante l'anno alcuni scoiattoli hanno raccolto ghiande fresche, altri hanno impastato torte di nocciole, altri hanno costruito ponticelli sui ruscelli, altri ancora hanno riparato le tane dei vicini. Il Consiglio del Bosco vuole sapere quanto ha prodotto, in tutto, la comunità negli ultimi dodici mesi.
+
+Il contabile della quercia segue tre regole per non contare due volte la stessa cosa.
+
+Prima regola: non conta le ghiande già messe da parte l'anno scorso, perché erano già state contate allora.
+
+Seconda regola: non somma la farina venduta al fornaio e poi anche la torta fatta con quella farina, altrimenti conterebbe la farina due volte. Registra solo il prodotto finale.
+
+Terza regola: raggruppa tutto in quattro voci. Le torte mangiate dalle famiglie. I nuovi forni e i nuovi ponticelli, che servono a produrre di più in futuro. I sentieri pubblici riparati dal Consiglio. E la differenza tra le torte vendute ai boschi vicini e quelle comprate da fuori.
+
+Poi arriva una grandinata. Il raccolto è scarso, e una torta non costa più dieci ghiande, ma dodici. I fornai sfornano lo stesso numero di torte dell'anno prima, ma il registro dei prezzi segna una cifra più alta. Se gli scoiattoli guardassero solo il cartellino, crederebbero di essere diventati più ricchi. In realtà, sulla tavola c'è la stessa quantità di cibo.
+
+Fuori dalla storia, il bosco è l'economia di un Paese. E quelle quattro voci sono la formula più famosa della macroeconomia: Y è uguale a C più I più G più N X.
+
+Y è il prodotto interno lordo, il PIL. C sono i consumi delle famiglie. I sono gli investimenti delle imprese, in macchinari, software e immobili. G è la spesa pubblica, per servizi e infrastrutture. E N X sono le esportazioni nette, cioè le esportazioni meno le importazioni.
+
+Gli istituti di statistica, come l'ISTAT in Italia ed Eurostat in Europa, calcolano il PIL in due versioni. Il PIL nominale moltiplica le quantità prodotte per i prezzi di quest'anno: cresce sia quando si produce di più, sia quando i prezzi aumentano. Il PIL reale, invece, tiene fermi i prezzi a un anno di riferimento, e isola la variazione dei volumi davvero prodotti.
+
+Tra il duemilaventuno e il duemilaventitré, il PIL nominale italiano ed europeo è cresciuto a ritmi vicini al sei, otto per cento l'anno. Ma gran parte di quell'aumento era il rincaro di energia e alimentari. In termini reali, la crescita è stata molto più contenuta.
+
+Sul lungo periodo contano due motori. La crescita estensiva: più ore lavorate, più lavoratori, più macchinari. E la crescita intensiva: più produttività per ogni ora lavorata, grazie a tecnologia, istruzione e organizzazione migliore. È la seconda che alza davvero il tenore di vita.
+
+Quando leggi che l'economia è cresciuta dell'uno per cento, chiediti sempre se si parla di crescita reale o nominale. Se il PIL nominale sale del cinque per cento ma l'inflazione è al sei, in termini reali il Paese si sta contraendo.
+
+In sintesi: il PIL reale misura la produzione fisica, depurata dai prezzi. E la crescita duratura nasce dalla produttività, non dal gonfiarsi dei prezzi.
+
+Domanda per te. Se i prezzi salgono del venti per cento, ma la quantità di beni e servizi prodotti resta identica, cosa succede?
+
+Pensaci un attimo.
+
+La risposta: il PIL nominale sale del venti per cento, mentre il PIL reale resta fermo.
+
+Modulo due. Il PIL a parità di potere d'acquisto e il PIL pro capite.
+
+Le ghiande sono i soldi, ma due sacchi identici non comprano la stessa vita in due boschi diversi.
+
+Immagina due boschi confinanti, separati da un fiume: la Grande Quercia e la Valle dei Noccioli. Alla fine dell'anno, entrambi hanno prodotto beni per diecimila ghiande. Sembrano ricchi allo stesso modo. Poi arriva un osservatore attento, e scopre due fatti.
+
+Il primo: gli abitanti. Alla Grande Quercia vivono cento scoiattoli, e ciascuno dispone in media di cento ghiande l'anno. Nella Valle dei Noccioli vivono cinquecento scoiattoli, e la media scende a venti ghiande a testa.
+
+Il secondo fatto: i prezzi. Alla Grande Quercia, una zuppa calda e una tana in affitto costano venti ghiande. Nella Valle dei Noccioli, la stessa zuppa e la stessa tana ne costano solo cinque, perché manodopera e affitti costano molto meno.
+
+Fai il conto. Alla Grande Quercia uno scoiattolo compra cinque zuppe. Nella Valle ne compra quattro. Il divario è molto più piccolo di quanto dicessero le cifre grezze. Per un confronto onesto, bisogna chiedersi non quante ghiande hai, ma quanta vita reale ci compri.
+
+Nel mondo reale servono due correzioni.
+
+La prima è il PIL pro capite: il PIL totale diviso per il numero di abitanti.
+
+La seconda è il PIL a parità di potere d'acquisto, che si scrive P P A. Invece di usare il cambio finanziario del giorno, applica un tasso teorico calcolato su un paniere comune di beni e servizi: affitti, cibo, trasporti, un taglio di capelli. In questo modo si eguaglia il costo della vita.
+
+Perché i servizi costano meno nei Paesi emergenti? I beni scambiati sui mercati globali, come il petrolio o gli smartphone, hanno prezzi simili ovunque. I servizi locali, come il barbiere, il ristorante o l'edilizia, costano molto meno dove i salari sono più bassi. In economia si chiama effetto Balassa-Samuelson.
+
+Il risultato è un grande scarto tra PIL nominale e PIL P P A. In dollari correnti gli Stati Uniti restano la prima economia mondiale. Ma a parità di potere d'acquisto la Cina li ha superati già da diversi anni, perché un dollaro convertito in yuan compra più beni e servizi locali in Cina che negli Stati Uniti. E Paesi molto popolosi come l'India o l'Indonesia hanno un PIL aggregato enorme, ma un PIL pro capite molto più basso rispetto a piccole economie ad alta produttività, come la Svizzera o l'Irlanda.
+
+Il PIL ha comunque dei limiti, riconosciuti dallo stesso Kuznets e dalla Commissione Stiglitz, Sen e Fitoussi, nel duemilanove. È una media: non dice se la ricchezza è concentrata in poche mani o ben distribuita. E non conta il lavoro domestico e di cura non retribuito, né la qualità dell'aria, né l'esaurimento delle risorse naturali.
+
+Per questo uno stipendio di duemila euro netti permette vite molto diverse a seconda di dove vivi. A Milano o a Zurigo gran parte del reddito se ne va in affitti e servizi locali. In una città più economica, lo stesso importo compra di più. Confrontare stipendi tra Paesi senza correggere per il costo della vita porta spesso a conclusioni sbagliate.
+
+In sintesi: per confrontare la produzione per abitante, usa il PIL P P A pro capite. E per valutare la qualità della vita, aggiungi sempre distribuzione dei redditi, salute, tempo libero e sostenibilità.
+
+Domanda per te. Perché il PIL P P A pro capite confronta meglio il potere d'acquisto tra due Paesi, rispetto al PIL nominale al cambio di mercato?
+
+Pensaci un attimo.
+
+La risposta: perché tiene conto sia del numero di abitanti, sia del diverso costo della vita locale.
+
+Modulo tre. Scala lineare e scala logaritmica.
+
+Le ghiande sono i soldi, ma il modo in cui le disegni su un grafico può farti credere l'opposto della realtà.
+
+Due scoiattoli disegnano sulla corteccia la crescita delle loro riserve per vent'anni.
+
+Il primo parte con dieci ghiande, e ogni anno raddoppia: dieci, venti, quaranta, ottanta, centosessanta, e così via. Supera le diecimila ghiande al decimo anno, e i dieci milioni al ventesimo.
+
+Il secondo parte con diecimila ghiande, ma il suo bosco è maturo, e cresce di un costante tre per cento l'anno.
+
+Se il cartografo usa un righello classico, in cui ogni tacca aggiunge sempre la stessa quantità, accade un doppio inganno.
+
+Primo: per i primi anni la scorta del primo scoiattolo sembra piatta, come se non crescesse affatto, anche se raddoppia ogni anno. Poi, di colpo, impenna quasi in verticale.
+
+Secondo: passare da dieci a venti ghiande occupa un millimetro invisibile, e passare da diecimila a diecimiladieci sembra altrettanto minuscolo. Ma più dieci su dieci è un raddoppio, cioè il cento per cento. Più dieci su diecimila è appena lo zero virgola uno per cento.
+
+Allora cambia righello. Adotta una scala in cui ogni tacca moltiplica per dieci: uno, dieci, cento, mille, diecimila. E la magia si rivela. Chi cresce a una percentuale costante disegna una linea perfettamente dritta. E chi cresce al sette per cento l'anno ha una retta più inclinata di chi cresce al tre per cento, qualunque sia il punto di partenza.
+
+Fuori dalla storia: nella scala lineare l'asse verticale avanza per addizione, e spazi uguali rappresentano la stessa variazione assoluta. Nella scala logaritmica avanza per moltiplicazione: spazi uguali rappresentano lo stesso fattore, cioè la stessa variazione percentuale.
+
+Se una grandezza cresce a un tasso composto costante, il suo logaritmo cresce in modo lineare nel tempo, e l'inclinazione sul grafico è proporzionale al tasso di crescita. Usare il logaritmo naturale o quello in base dieci cambia soltanto i numeri stampati sull'asse, mai la forma delle curve.
+
+Un esempio dalla finanza. Guarda l'indice azionario americano Standard and Poor's cinquecento, dal millenovecentocinquanta a oggi, su scala lineare. Il crollo del millenovecentottantasette, meno venti virgola cinque per cento in un solo giorno, o quello del millenovecentosettantatré, settantaquattro, circa meno quarantotto per cento da massimo a minimo, sembrano semplici increspature, accanto alle oscillazioni successive al duemilaventi. Su scala logaritmica, invece, quelle crisi riprendono le loro vere proporzioni, e si vede un canale di crescita storica sorprendentemente regolare.
+
+C'è un limite matematico: il logaritmo esiste solo per numeri positivi. La scala logaritmica non può rappresentare lo zero né valori negativi, come un deficit o un tasso negativo. In quei casi serve la scala lineare.
+
+Saper leggere la scala di un grafico è anche una difesa dai grafici ingannevoli. Un fondo mostrato su trent'anni in scala lineare può far sembrare straordinari gli ultimi tre anni, solo perché la base di partenza è diventata più grande. Passando alla scala logaritmica, vedi subito se il tasso di crescita è accelerato, rimasto costante o rallentato.
+
+In sintesi: usa la scala logaritmica per confrontare tassi di crescita su molti ordini di grandezza, come i PIL storici, le borse, l'inflazione cumulata. E ricorda che non accetta zero né numeri negativi.
+
+Domanda per te. Perché una crescita percentuale costante appare come una retta in scala logaritmica?
+
+Pensaci un attimo.
+
+La risposta: perché su quella scala, distanze verticali uguali corrispondono alla stessa variazione percentuale.
+
+Fine dell'unità uno.

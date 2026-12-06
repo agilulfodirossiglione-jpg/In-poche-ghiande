@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">In Poche Ghiande</string>
+    <string name="habits_screen_title">Serie &amp; Missioni</string>
+    <string name="habits_screen_subtitle">Abitudini quotidiane e promemoria offline</string>
+    <string name="cd_habits_back">Torna indietro</string>
+    <string name="cd_open_habits">Apri Serie giornaliera, missioni e promemoria</string>
+    <string name="cd_daily_streak">Serie giornaliera</string>
+    <string name="cd_acorn_shield">Ghianda Scudo salva-serie</string>
+    <string name="cd_acorn_coins">Ghiande d\'Oro</string>
+</resources>

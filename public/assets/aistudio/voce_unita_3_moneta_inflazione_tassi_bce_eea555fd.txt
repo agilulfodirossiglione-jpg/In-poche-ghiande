@@ -1,0 +1,95 @@
+Le ghiande. Guida narrativa all'economia, alla finanza e ai mercati.
+
+Unità tre. Moneta, inflazione e tassi della Banca Centrale Europea.
+
+Modulo sei. Inflazione, indice dei prezzi al consumo e deflatore del PIL.
+
+Le ghiande sono i soldi. Se un autunno la quercia ne produce il doppio, nessuno è diventato più ricco: è cambiato solo quante ghiande servono per comprare una noce. Se succede una volta, è un salto dei prezzi. Se continua anno dopo anno, è inflazione: prezzi che salgono in modo diffuso e persistente.
+
+Piove al momento giusto, e la quercia produce diecimila ghiande invece di cinquemila. Le dispense si riempiono. All'inizio sembra una fortuna collettiva. Ma il castoro che vende noci osserva la scena: gli scoiattoli hanno le dispense piene, e le noci sono sempre le stesse. Alza il prezzo da cinque a otto ghiande. Non è cattiveria: ci sono più ghiande che noci, e il prezzo misura la scarsità relativa, non la quantità di denaro.
+
+Lo scoiattolo che aveva cento ghiande da parte prima comprava venti noci. Ora ne compra dodici. Nessuno gli ha rubato niente, la dispensa è intatta. Ma ha perso potere d'acquisto. È una tassa silenziosa, che nessuno ha votato.
+
+E perché la Grande Quercia non punta a zero, ma al due per cento? Perché un filo di inflazione permette ai salari reali di aggiustarsi senza tagliare quelli nominali, che nessuno accetta di vedersi ridurre. Spinge a comprare oggi invece di rimandare. E lascia spazio per abbassare i tassi quando arriva una crisi. Con la deflazione, invece, tutti aspettano, i prezzi scendono ancora, e l'economia si blocca.
+
+Nel mondo reale ci sono due spinte.
+
+La spinta monetaria e di domanda: se circola più denaro, o c'è troppa domanda rispetto ai beni disponibili, i prezzi salgono.
+
+E la spinta dall'offerta: se scarseggiano energia, gas o materie prime, i prezzi salgono anche senza nuova moneta. Come nel duemilaventidue, con il gas europeo arrivato a oltre dieci volte i livelli abituali.
+
+Per misurare i prezzi ci sono tre termometri.
+
+Il primo è l'I P C, l'indice dei prezzi al consumo: segue un paniere rappresentativo degli acquisti delle famiglie, compresi beni importati come carburanti ed energia.
+
+Il secondo è l'I P P, l'indice dei prezzi alla produzione: rileva i listini all'uscita delle fabbriche, e spesso anticipa le tensioni al dettaglio.
+
+Il terzo è il deflatore del PIL: si ottiene dividendo il PIL nominale per il PIL reale e moltiplicando per cento. Misura i prezzi di tutta la produzione interna finale, ed esclude le importazioni.
+
+Ora i numeri, non le sensazioni. Nell'ottobre duemilaventidue l'inflazione dell'eurozona toccò il dieci virgola sei per cento, il massimo dalla nascita dell'euro. Tra il duemilaventiquattro e il duemilaventicinque rientrò intorno al due per cento.
+
+Ma nel duemilaventisei è risalita. Secondo la stima preliminare di novembre, è al tre virgola sette per cento nell'eurozona, dopo il quattro per cento di ottobre, e al cinque virgola cinque per cento in Italia. La spinta arriva dai prezzi dell'energia, legati al conflitto in Medio Oriente.
+
+La storia ricorda quanto siano pericolosi gli estremi. Nel millenovecentoventitré l'iperinflazione tedesca cancellò i risparmi della classe media in meno di due anni. Tra il millenovecentosettantanove e il millenovecentoottantuno, la banca centrale americana, guidata da Paul Volcker, portò i tassi vicino al venti per cento per fermare un'inflazione al quattordici virgola otto per cento, pagando il prezzo di due recessioni ravvicinate.
+
+Chi guadagna e chi perde? C'è una ridistribuzione silenziosa.
+
+Sugli stipendi, conta il salario reale, non quello nominale. Se l'inflazione corre all'otto per cento e l'aumento contrattuale è del tre, perdi circa il quattro virgola sei per cento di potere d'acquisto, anche con una busta paga più alta.
+
+Sui mutui, con un tasso variabile la rata può salire, per esempio, da cinquecento a settecento euro in un anno. Con un tasso fisso, la rata nominale resta identica mentre i prezzi salgono, e quindi pesa sempre meno.
+
+Sul risparmio, un conto allo zero virgola cinque per cento, con inflazione all'otto, perde circa il sette per cento l'anno in termini reali. Tenere i soldi fermi non è mai davvero neutro.
+
+In sintesi: l'inflazione erode silenziosamente risparmi e stipendi fissi, mentre alleggerisce il peso reale dei debiti a tasso fisso. Per misurarla, bisogna distinguere tra il paniere delle famiglie, cioè l'I P C, e la produzione interna, cioè il deflatore del PIL.
+
+Domanda per te. Qual è una differenza fondamentale tra l'I P C e il deflatore del PIL?
+
+Pensaci un attimo.
+
+La risposta: l'I P C segue un paniere di consumi delle famiglie, compresi i beni importati. Il deflatore misura i prezzi di tutta la produzione interna.
+
+Modulo sette. I tassi della Banca Centrale Europea e la trasmissione all'economia.
+
+Le ghiande sono i soldi, e qualcuno deve regolare la temperatura del bosco, prima che i prezzi brucino tutto, o che il freddo congeli gli scambi.
+
+Nel Grande Bosco c'è una Quercia Centrale, che custodisce le ghiande comuni e le presta alle banche locali. Non presta direttamente ai singoli scoiattoli: fissa tre tariffe ufficiali per tutte le banche. Quanto riconosce a chi lascia ghiande depositate da lei per una notte. Quanto chiede per i prestiti settimanali. E quanto fa pagare i prestiti d'emergenza.
+
+Quando troppe ghiande inseguono poche noci e i prezzi salgono in fretta, la Quercia Centrale alza il costo del denaro. Ogni banca locale fa un calcolo immediato: se la Quercia Centrale paga il due e mezzo, o il quattro per cento sicuro sui depositi, non può più prestare ghiande a una famiglia per costruire la tana al due. Così le banche alzano subito gli interessi sui prestiti tra loro, e poi sui mutui.
+
+Chi ha un mutuo variabile paga di più ogni mese, e chi voleva ingrandire la tana rimanda i lavori. La domanda rallenta e, dopo un ritardo fisiologico lungo le tubature del credito, anche la corsa dei prezzi frena. Il termostato raffredda i prezzi, ma stringe le tasche. Non esiste un tasso che sistemi tutto: esiste un compromesso.
+
+Nel mondo reale, la Banca Centrale Europea ha il mandato della stabilità dei prezzi, definita come un'inflazione simmetrica attorno al due per cento nel medio termine, nell'area euro. E governa il costo della moneta attraverso tre tassi ufficiali.
+
+Il tasso sui depositi: ciò che la banca centrale paga alle banche per la liquidità lasciata per una notte. Con liquidità abbondante, è il vero pavimento dei tassi del mercato monetario.
+
+Il tasso sulle operazioni di rifinanziamento principali: il costo del credito settimanale per le banche.
+
+E il tasso sul rifinanziamento marginale: il tetto per la liquidità d'emergenza.
+
+Da Francoforte, l'impulso arriva alle famiglie attraverso due riferimenti di mercato.
+
+L'Euribor, di breve termine: segue quasi in tempo reale i tassi della banca centrale e le attese sulle prossime riunioni, e guida i mutui a tasso variabile.
+
+E l'Euro I R S, il tasso swap a dieci, trenta anni: incorpora le aspettative su tassi e inflazione nel lungo periodo, e fa da riferimento per i mutui a tasso fisso.
+
+Il ciclo duemilaventidue, duemilaventisei. Dopo gli anni dei tassi negativi, con il tasso sui depositi a meno zero virgola cinquanta per cento fino a metà duemilaventidue, davanti a un'inflazione al dieci virgola sei per cento la Banca Centrale Europea fece la stretta più rapida della sua storia: dieci rialzi in quattordici mesi, fino al quattro per cento.
+
+Rientrata l'inflazione verso il due per cento nel duemilaventiquattro e duemilaventicinque, tagliò i tassi. Ma nel duemilaventisei una nuova spinta energetica, legata al conflitto in Medio Oriente, ha riportato i prezzi tra il tre virgola sette e il quattro per cento nell'eurozona, e al cinque virgola cinque per cento in Italia a novembre.
+
+Francoforte è tornata ad alzare i tassi a giugno e a settembre, fino al due e mezzo per cento sui depositi. Il ventinove ottobre li ha lasciati invariati, e la prossima riunione è il diciassette dicembre.
+
+Un tasso più alto non abbassa il prezzo del petrolio. Ma evita che i rincari si trasmettano a salari e listini.
+
+Poi c'è il ritardo di trasmissione. Secondo la ricerca empirica della Banca Centrale Europea e della Banca d'Italia, i mercati finanziari reagiscono in pochi giorni, i nuovi mutui in pochi mesi, ma l'effetto pieno sui prezzi al consumo arriva con un ritardo di circa dodici, diciotto mesi.
+
+Sul bilancio familiare, quando il tasso di riferimento sale di un punto percentuale, la rata di un mutuo a venticinque anni cresce di circa l'undici, dodici per cento: per esempio, da seicento a circa seicentosettanta euro al mese. Sui mutui variabili, l'effetto scatta ai ricalcoli periodici. Su quelli fissi già stipulati, la rata resta invariata.
+
+In sintesi: i tassi della banca centrale fissano il pavimento del costo del denaro nell'eurozona. Si riflettono rapidamente su Euribor, tassi swap e mutui, ma frenano l'inflazione con un ritardo di dodici, diciotto mesi.
+
+Domanda per te. Quando la banca centrale alza rapidamente il tasso sui depositi per riportare l'inflazione verso il due per cento, quale catena di effetti si attiva?
+
+Pensaci un attimo.
+
+La risposta: salgono l'Euribor e i tassi sui prestiti, si raffreddano consumi e credito, e l'inflazione rallenta dopo dodici, diciotto mesi.
+
+Fine dell'unità tre.
