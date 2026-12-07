@@ -33,6 +33,7 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.Stop
+import androidx.compose.material.icons.filled.Storefront
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
@@ -69,6 +70,8 @@ import com.example.domain.CurriculumCatalog
 import com.example.domain.LessonModule
 import com.example.domain.TrailLessonNode
 import com.example.domain.TrailNodeStatus
+import com.example.habits.HabitState
+import com.example.habits.HabitStore
 import com.example.ui.components.AudioSection
 import com.example.ui.components.EditorialBrandHeader
 import com.example.ui.components.LessonAudioPlayerBar
@@ -99,27 +102,59 @@ data class LessonDetailUiState(
   val miniGameExplored: Boolean = false,
   val earnedXp: Int = 0,
   val hasNextLesson: Boolean = true,
+  val isCurrentLessonLocked: Boolean = false,
+  val nextLessonIsLockedUnit5: Boolean = false,
+  val extraUnitUnlocked: Boolean = false,
+  val extraUnitRequiredXp: Int = 500,
+  val extraUnitCostCoins: Int = 50,
+  val totalXp: Int = 0,
+  val acornCoins: Int = 0,
 )
 
-class LessonViewModel(private val repository: ProgressRepository) : ViewModel() {
+class LessonViewModel(
+  private val repository: ProgressRepository,
+  habitStore: HabitStore? = null,
+) : ViewModel() {
   private val selectedLessonId = MutableStateFlow(1)
+  private val habitFlow: StateFlow<HabitState> = habitStore?.state ?: MutableStateFlow(HabitState())
 
   @OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)
   val uiState: StateFlow<LessonDetailUiState> =
     selectedLessonId
       .flatMapLatest { id ->
-        combine(repository.observeLessonStatus(id), repository.trailNodes) { node, allNodes ->
+        combine(
+          repository.observeLessonStatus(id),
+          repository.trailNodes,
+          repository.userStats,
+          habitFlow,
+        ) { node, allNodes, stats, habits ->
           val module =
             node?.module
               ?: CurriculumCatalog.lessons.firstOrNull { it.id == id }
               ?: CurriculumCatalog.lessons.first()
+          val nextModule = CurriculumCatalog.lessons.firstOrNull { it.id == module.id + 1 }
+          val isCurrentLocked =
+            when {
+              module.unitNumber == 5 && !habits.extraUnitUnlocked -> true
+              node != null -> node.status == TrailNodeStatus.LOCKED
+              else -> false
+            }
+          val nextIsLockedUnit5 =
+            nextModule?.unitNumber == 5 && !habits.extraUnitUnlocked
           LessonDetailUiState(
             module = module,
             allNodes = allNodes,
             isCompleted = node?.status == TrailNodeStatus.COMPLETED,
             miniGameExplored = node?.miniGameExplored == true,
             earnedXp = node?.earnedXp ?: 0,
-            hasNextLesson = module.id < CurriculumCatalog.lessons.size,
+            hasNextLesson = nextModule != null,
+            isCurrentLessonLocked = isCurrentLocked,
+            nextLessonIsLockedUnit5 = nextIsLockedUnit5,
+            extraUnitUnlocked = habits.extraUnitUnlocked,
+            extraUnitRequiredXp = habits.extraUnitRequiredXp,
+            extraUnitCostCoins = habits.extraUnitCostCoins,
+            totalXp = stats.totalXp,
+            acornCoins = habits.acornCoins,
           )
         }
       }
@@ -151,6 +186,7 @@ fun LessonDetailScreen(
   onNavigateBack: () -> Unit,
   onNavigateToLesson: (Int) -> Unit,
   onNavigateToFinalQuiz: () -> Unit,
+  onNavigateToEmporio: () -> Unit = {},
   modifier: Modifier = Modifier,
 ) {
   viewModel.loadLesson(lessonId)
@@ -159,9 +195,11 @@ fun LessonDetailScreen(
   val woodland = LocalWoodlandColors.current
   val audioController = rememberLessonAudioController()
 
-  LaunchedEffect(lessonId, module.podcastAudioResId) {
+  LaunchedEffect(lessonId, module.podcastAudioResId, state.isCurrentLessonLocked) {
     audioController.stop()
-    audioController.preparePodcastIfAvailable(module)
+    if (!state.isCurrentLessonLocked) {
+      audioController.preparePodcastIfAvailable(module)
+    }
   }
 
   var selectedAnswerIdx by remember(lessonId) { mutableStateOf<Int?>(null) }
@@ -268,6 +306,21 @@ fun LessonDetailScreen(
             }
           }
 
+          // Hero Editorial Section: if locked, show Emporio/trail gate instead of lesson content
+          if (state.isCurrentLessonLocked) {
+            item {
+              LockedLessonGateCard(
+                module = module,
+                needsEmporioUnlock = module.unitNumber == 5 && !state.extraUnitUnlocked,
+                totalXp = state.totalXp,
+                requiredXp = state.extraUnitRequiredXp,
+                acornCoins = state.acornCoins,
+                requiredCoins = state.extraUnitCostCoins,
+                onNavigateToEmporio = onNavigateToEmporio,
+                onNavigateBack = onNavigateBack,
+              )
+            }
+          } else {
           // Hero Editorial Section: 2-column on wide screens, stacked on phones
           item {
             if (isWideLayout) {
@@ -291,6 +344,7 @@ fun LessonDetailScreen(
                   LessonVisualHeader(
                     miniGameType = module.miniGameType,
                     caption = module.visualDescription,
+                    moduleId = module.id,
                   )
                 }
               }
@@ -305,6 +359,7 @@ fun LessonDetailScreen(
                 LessonVisualHeader(
                   miniGameType = module.miniGameType,
                   caption = module.visualDescription,
+                  moduleId = module.id,
                 )
               }
             }
@@ -473,26 +528,46 @@ fun LessonDetailScreen(
                     }
                     Button(
                       onClick = {
-                        if (state.hasNextLesson) onNavigateToLesson(module.id + 1)
-                        else onNavigateToFinalQuiz()
+                        when {
+                          state.nextLessonIsLockedUnit5 -> onNavigateToEmporio()
+                          state.hasNextLesson -> onNavigateToLesson(module.id + 1)
+                          else -> onNavigateToFinalQuiz()
+                        }
                       },
                       modifier = Modifier.weight(1.4f).height(48.dp).testTag("next_lesson_button"),
                       shape = RoundedCornerShape(999.dp),
-                      colors = ButtonDefaults.buttonColors(containerColor = ForestGreen),
+                      colors =
+                        ButtonDefaults.buttonColors(
+                          containerColor =
+                            if (state.nextLessonIsLockedUnit5) TerracottaCopper else ForestGreen
+                        ),
                     ) {
-                      Text(
-                        text = if (state.hasNextLesson) "Modulo ${"%02d".format(module.id + 1)}" else "Sfida Finale",
-                      )
-                      Spacer(modifier = Modifier.width(6.dp))
-                      Icon(
-                        imageVector = Icons.AutoMirrored.Filled.ArrowForward,
-                        contentDescription = null,
-                      )
+                      if (state.nextLessonIsLockedUnit5) {
+                        Icon(
+                          imageVector = Icons.Filled.Storefront,
+                          contentDescription = null,
+                          modifier = Modifier.size(18.dp),
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Text("Sblocca Unità 5")
+                      } else {
+                        Text(
+                          text =
+                            if (state.hasNextLesson) "Modulo ${"%02d".format(module.id + 1)}"
+                            else "Sfida Finale",
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Icon(
+                          imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                          contentDescription = null,
+                        )
+                      }
                     }
                   }
                 }
               }
             }
+          }
           }
 
           item { Spacer(modifier = Modifier.height(20.dp)) }
@@ -947,3 +1022,89 @@ private fun parseFormattedCopy(raw: String): AnnotatedString =
       i++
     }
   }
+
+@Composable
+private fun LockedLessonGateCard(
+  module: LessonModule,
+  needsEmporioUnlock: Boolean,
+  totalXp: Int,
+  requiredXp: Int,
+  acornCoins: Int,
+  requiredCoins: Int,
+  onNavigateToEmporio: () -> Unit,
+  onNavigateBack: () -> Unit,
+) {
+  val woodland = LocalWoodlandColors.current
+  Surface(
+    shape = RoundedCornerShape(20.dp),
+    color = MaterialTheme.colorScheme.surface,
+    border = BorderStroke(1.2.dp, woodland.cardBorder),
+    modifier = Modifier.fillMaxWidth().testTag("locked_lesson_gate_card"),
+  ) {
+    Column(
+      modifier = Modifier.padding(20.dp),
+      verticalArrangement = Arrangement.spacedBy(14.dp),
+      horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+      Surface(
+        shape = CircleShape,
+        color = ParchmentTonal,
+        modifier = Modifier.size(56.dp),
+      ) {
+        Box(contentAlignment = Alignment.Center) {
+          Icon(
+            imageVector = Icons.Filled.Lock,
+            contentDescription = "Modulo bloccato",
+            tint = TerracottaCopper,
+            modifier = Modifier.size(26.dp),
+          )
+        }
+      }
+
+      Text(
+        text =
+          if (needsEmporioUnlock) "Unità 5 · Il Bosco dei Rischi bloccata"
+          else "Modulo ${"%02d".format(module.number)} bloccato",
+        style = MaterialTheme.typography.titleLarge,
+        color = BarkBrown,
+      )
+
+      Text(
+        text =
+          if (needsEmporioUnlock) {
+            "Per accedere al Modulo ${"%02d".format(module.number)} (${module.fullTitle}) e a tutta l'Unità 5 devi prima acquistarla nell'Emporio con $requiredXp XP ($totalXp/$requiredXp) e $requiredCoins Ghiande d'Oro ($acornCoins/$requiredCoins)."
+          } else {
+            "Completa prima i moduli precedenti del sentiero per sbloccare questa lezione."
+          },
+        style = MaterialTheme.typography.bodyMedium,
+        color = InkMuted,
+      )
+
+      if (needsEmporioUnlock) {
+        Button(
+          onClick = onNavigateToEmporio,
+          modifier = Modifier.fillMaxWidth().height(48.dp).testTag("locked_gate_emporio_button"),
+          shape = RoundedCornerShape(999.dp),
+          colors = ButtonDefaults.buttonColors(containerColor = TerracottaCopper),
+        ) {
+          Icon(
+            imageVector = Icons.Filled.Storefront,
+            contentDescription = null,
+            modifier = Modifier.size(18.dp),
+          )
+          Spacer(modifier = Modifier.width(8.dp))
+          Text("Vai all'Emporio per sbloccare")
+        }
+      }
+
+      OutlinedButton(
+        onClick = onNavigateBack,
+        modifier = Modifier.fillMaxWidth().height(48.dp),
+        shape = RoundedCornerShape(999.dp),
+      ) {
+        Text("Torna al Percorso")
+      }
+    }
+  }
+}
+

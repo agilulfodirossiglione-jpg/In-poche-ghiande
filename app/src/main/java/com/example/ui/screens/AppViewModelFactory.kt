@@ -15,7 +15,7 @@ class AppViewModelFactory(
   override fun <T : ViewModel> create(modelClass: Class<T>): T {
     return when {
       modelClass.isAssignableFrom(TrailViewModel::class.java) -> TrailViewModel(repository, habitStore) as T
-      modelClass.isAssignableFrom(LessonViewModel::class.java) -> LessonViewModel(repository) as T
+      modelClass.isAssignableFrom(LessonViewModel::class.java) -> LessonViewModel(repository, habitStore) as T
       modelClass.isAssignableFrom(SimulatorViewModel::class.java) -> SimulatorViewModel() as T
       modelClass.isAssignableFrom(QuizViewModel::class.java) -> QuizViewModel(repository, habitStore) as T
       modelClass.isAssignableFrom(EmporioViewModel::class.java) -> {

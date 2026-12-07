@@ -43,6 +43,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -69,6 +70,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
+import com.example.R
 import com.example.data.ProgressRepository
 import com.example.data.UserStatsEntity
 import com.example.domain.CharacterAvatar
@@ -109,6 +111,8 @@ data class TrailUiState(
   val activeLessonId: Int? = 1,
   val isFinalQuizUnlocked: Boolean = false,
   val extraUnitUnlocked: Boolean = false,
+  val extraUnitRequiredXp: Int = 500,
+  val extraUnitCostCoins: Int = 50,
   val ownedStoreAvatarIds: Set<Int> = emptySet(),
   val isXpBoostActive: Boolean = false,
   val acornCoins: Int = 0,
@@ -142,6 +146,8 @@ class TrailViewModel(
           activeLessonId = activeNode?.module?.id,
           isFinalQuizUnlocked = completedCount >= nodes.size && nodes.isNotEmpty(),
           extraUnitUnlocked = habits.extraUnitUnlocked,
+          extraUnitRequiredXp = habits.extraUnitRequiredXp,
+          extraUnitCostCoins = habits.extraUnitCostCoins,
           ownedStoreAvatarIds = habits.ownedStoreAvatarIds,
           isXpBoostActive = habits.isXpBoostActive,
           acornCoins = habits.acornCoins,
@@ -231,7 +237,11 @@ fun TrailScreen(
               },
               onContinueClick = {
                 val activeId = state.activeLessonId
-                if (activeId != null) onOpenLesson(activeId) else onOpenFinalQuiz()
+                when {
+                  activeId != null -> onOpenLesson(activeId)
+                  !state.extraUnitUnlocked -> onOpenEmporio()
+                  else -> onOpenFinalQuiz()
+                }
               },
             )
           }
@@ -247,11 +257,13 @@ fun TrailScreen(
                   isUnlocked = state.extraUnitUnlocked,
                   totalXp = state.stats.totalXp,
                   acornCoins = state.acornCoins,
+                  requiredXp = state.extraUnitRequiredXp,
+                  requiredCoins = state.extraUnitCostCoins,
                   onClick = {
                     if (state.extraUnitUnlocked) {
                       scope.launch {
                         snackbarHostState.showSnackbar(
-                          "Unità 5 sbloccata! Pronta ad accogliere i tuoi nuovi moduli e podcast."
+                          "Unità 5 sbloccata! I moduli dal 11 al 14 sono ora attivi sul sentiero."
                         )
                       }
                     } else {
@@ -289,9 +301,21 @@ fun TrailScreen(
                     onClick = {
                       if (node.status == TrailNodeStatus.LOCKED) {
                         scope.launch {
-                          snackbarHostState.showSnackbar(
-                            "Completa prima il Modulo ${"%02d".format(node.module.number - 1)} per avanzare sul sentiero!"
-                          )
+                          if (node.module.unitNumber == 5 && !state.extraUnitUnlocked) {
+                            val res =
+                              snackbarHostState.showSnackbar(
+                                message =
+                                  "Unità 5 bloccata! Sbloccala nell'Emporio con ${state.extraUnitRequiredXp} XP e ${state.extraUnitCostCoins} Ghiande d'Oro.",
+                                actionLabel = "Emporio",
+                              )
+                            if (res == SnackbarResult.ActionPerformed) {
+                              onOpenEmporio()
+                            }
+                          } else {
+                            snackbarHostState.showSnackbar(
+                              "Completa prima il Modulo ${"%02d".format(node.module.number - 1)} per avanzare sul sentiero!"
+                            )
+                          }
                         }
                       } else {
                         onOpenLesson(node.module.id)
@@ -586,15 +610,28 @@ private fun CharacterXpJourneyCard(
         onClick = onContinueClick,
         modifier = Modifier.fillMaxWidth().height(46.dp).testTag("continue_trail_button"),
         shape = RoundedCornerShape(999.dp),
-        colors = ButtonDefaults.buttonColors(containerColor = ForestGreen),
+        colors =
+          ButtonDefaults.buttonColors(
+            containerColor =
+              if (state.activeLessonId == null && !state.extraUnitUnlocked) TerracottaCopper
+              else ForestGreen
+          ),
       ) {
-        Icon(imageVector = Icons.Filled.PlayArrow, contentDescription = null)
+        Icon(
+          imageVector =
+            if (state.activeLessonId == null && !state.extraUnitUnlocked) Icons.Filled.Storefront
+            else Icons.Filled.PlayArrow,
+          contentDescription = null,
+        )
         Spacer(modifier = Modifier.width(6.dp))
         Text(
           text =
-            if (state.activeLessonId != null)
-              "Continua il percorso: Modulo ${"%02d".format(state.activeLessonId)}"
-            else "Apri il Trofeo Finale",
+            when {
+              state.activeLessonId != null ->
+                "Continua il percorso: Modulo ${"%02d".format(state.activeLessonId)}"
+              !state.extraUnitUnlocked -> "Sblocca Unità 5 nell'Emporio"
+              else -> "Apri il Trofeo Finale"
+            },
           style = MaterialTheme.typography.labelLarge,
         )
       }
@@ -614,7 +651,8 @@ private fun DuolingoUnitBanner(
       1 -> ForestGreen
       2 -> Color(0xFF3A623F)
       3 -> Color(0xFF6B4C2B)
-      else -> Color(0xFF2B5470)
+      4 -> Color(0xFF2B5470)
+      else -> TerracottaCopper
     }
   Surface(
     shape = RoundedCornerShape(18.dp),
@@ -772,23 +810,44 @@ private fun DuolingoStepRow(
         border = BorderStroke(1.dp, if (isActive) ForestGreen else woodland.cardBorder),
         modifier =
           Modifier
-            .widthIn(max = 186.dp)
+            .widthIn(max = 200.dp)
             .clip(RoundedCornerShape(12.dp))
             .clickable(onClick = onClick),
       ) {
-        Text(
-          text = "${"%02d".format(node.module.number)} · ${node.module.shortTitle}",
-          style = MaterialTheme.typography.labelMedium,
-          color =
-            when {
-              isCompleted -> ForestGreen
-              isLocked -> InkMuted
-              else -> BarkBrown
-            },
-          textAlign = TextAlign.Center,
-          maxLines = 2,
-          modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp),
-        )
+        Row(
+          modifier = Modifier.padding(horizontal = 8.dp, vertical = 5.dp),
+          verticalAlignment = Alignment.CenterVertically,
+          horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+          val modThumb =
+            when (node.module.id) {
+              11 -> R.drawable.img_mod_11_azioni
+              12 -> R.drawable.img_mod_12_diversificazione
+              13 -> R.drawable.img_mod_13_bolle
+              14 -> R.drawable.img_mod_14_pianificazione
+              else -> null
+            }
+          if (modThumb != null) {
+            Image(
+              painter = painterResource(id = modThumb),
+              contentDescription = null,
+              modifier = Modifier.size(22.dp).clip(RoundedCornerShape(6.dp)),
+              contentScale = ContentScale.Crop,
+            )
+          }
+          Text(
+            text = "${"%02d".format(node.module.number)} · ${node.module.shortTitle}",
+            style = MaterialTheme.typography.labelMedium,
+            color =
+              when {
+                isCompleted -> ForestGreen
+                isLocked -> InkMuted
+                else -> BarkBrown
+              },
+            textAlign = TextAlign.Center,
+            maxLines = 2,
+          )
+        }
       }
     }
   }
@@ -921,6 +980,8 @@ private fun BonusUnitSlotCard(
   isUnlocked: Boolean,
   totalXp: Int,
   acornCoins: Int,
+  requiredXp: Int,
+  requiredCoins: Int,
   onClick: () -> Unit,
 ) {
   val woodland = LocalWoodlandColors.current
@@ -930,7 +991,7 @@ private fun BonusUnitSlotCard(
     border = BorderStroke(1.2.dp, if (isUnlocked) ForestGreen else woodland.cardBorder),
     modifier =
       Modifier.fillMaxWidth()
-        .alpha(if (isUnlocked) 1f else 0.78f)
+        .alpha(if (isUnlocked) 1f else 0.9f)
         .clip(RoundedCornerShape(20.dp))
         .clickable(onClick = onClick)
         .testTag("trail_bonus_unit_5"),
@@ -976,9 +1037,9 @@ private fun BonusUnitSlotCard(
       Text(
         text =
           if (isUnlocked) {
-            "Sbloccata! Pronta ad accogliere i 4 moduli extra e i relativi podcast."
+            "Sbloccata! I 4 moduli su azioni, diversificazione, bolle e PAC sono ora accessibili."
           } else {
-            "Unità extra sbloccabile nell'Emporio con 500 XP ($totalXp/500) e 50 Ghiande d'Oro ($acornCoins/50)."
+            "Acquistala nell'Emporio con $requiredXp XP ($totalXp/$requiredXp) e $requiredCoins Ghiande d'Oro ($acornCoins/$requiredCoins) per sbloccare i moduli 11–14."
           },
         style = MaterialTheme.typography.bodySmall,
         color = if (isUnlocked) BarkBrown else InkMuted,

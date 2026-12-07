@@ -5,6 +5,9 @@ import com.example.domain.TrailLessonNode
 import com.example.domain.TrailNodeStatus
 import com.example.habits.HabitStore
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 
 class ProgressRepository(
@@ -12,23 +15,28 @@ class ProgressRepository(
   private val habitStore: HabitStore? = null,
 ) {
 
+  private val extraUnitUnlockedFlow: Flow<Boolean> =
+    habitStore?.state?.map { it.extraUnitUnlocked }?.distinctUntilChanged() ?: flowOf(false)
+
   val userStats: Flow<UserStatsEntity> =
     dao.observeUserStats().map { it ?: UserStatsEntity() }
 
   val trailNodes: Flow<List<TrailLessonNode>> =
-    dao.observeAllLessonProgress().map { rows ->
+    combine(dao.observeAllLessonProgress(), extraUnitUnlockedFlow) { rows, extraUnitUnlocked ->
       val byId = rows.associateBy { it.lessonId }
       var previousCompleted = true
       CurriculumCatalog.lessons.map { module ->
         val saved = byId[module.id]
         val isCompleted = saved?.isCompleted == true
+        val isBlockedByEmporio = module.unitNumber == 5 && !extraUnitUnlocked
         val status =
           when {
+            isBlockedByEmporio -> TrailNodeStatus.LOCKED
             isCompleted -> TrailNodeStatus.COMPLETED
             previousCompleted -> TrailNodeStatus.ACTIVE
             else -> TrailNodeStatus.LOCKED
           }
-        previousCompleted = isCompleted
+        previousCompleted = isCompleted && !isBlockedByEmporio
         TrailLessonNode(
           module = module,
           status = status,
@@ -43,7 +51,14 @@ class ProgressRepository(
 
   val allProgressRows: Flow<List<LessonProgressEntity>> = dao.observeAllLessonProgress()
 
+  private fun isLessonBlockedByEmporio(lessonId: Int): Boolean {
+    val module = CurriculumCatalog.lessons.firstOrNull { it.id == lessonId } ?: return false
+    if (module.unitNumber != 5) return false
+    return !(habitStore?.state?.value?.extraUnitUnlocked ?: false)
+  }
+
   suspend fun markMiniGameExplored(lessonId: Int): Int {
+    if (isLessonBlockedByEmporio(lessonId)) return 0
     val existing = dao.getLessonProgressOnce(lessonId) ?: LessonProgressEntity(lessonId = lessonId)
     if (existing.miniGameExplored) return 0
 
@@ -57,6 +72,7 @@ class ProgressRepository(
   }
 
   suspend fun markLessonCompleted(lessonId: Int): Int {
+    if (isLessonBlockedByEmporio(lessonId)) return 0
     val existing = dao.getLessonProgressOnce(lessonId) ?: LessonProgressEntity(lessonId = lessonId)
     if (existing.isCompleted) return 0
 

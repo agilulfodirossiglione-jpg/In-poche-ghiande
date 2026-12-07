@@ -62,6 +62,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewModelScope
+import com.example.R
 import com.example.data.ProgressRepository
 import com.example.domain.CurriculumCatalog
 import com.example.habits.AvatarPurchaseResult
@@ -231,6 +232,7 @@ fun EmporioScreen(
             icon = if (unitUnlocked) Icons.Filled.LockOpen else Icons.Filled.Lock,
             iconTint = if (unitUnlocked) Color.White else TerracottaCopper,
             iconBg = if (unitUnlocked) ForestGreen else GoldenOchreSoft,
+            avatarDrawableResId = R.drawable.img_bosco_rischi,
             testTag = if (unitUnlocked) "emporio_open_unlocked_unit" else "emporio_buy_extra_unit",
             onClick = {
               if (unitUnlocked) {

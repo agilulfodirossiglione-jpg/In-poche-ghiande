@@ -336,6 +336,10 @@ fun AppNavHost(factory: AppViewModelFactory) {
                 navController.popBackStack(AppRoutes.TRAIL, inclusive = false)
                 navigateTopLevel(AppRoutes.QUIZ)
               },
+              onNavigateToEmporio = {
+                navController.popBackStack(AppRoutes.TRAIL, inclusive = false)
+                navigateTopLevel(AppRoutes.EMPORIO)
+              },
             )
           }
 

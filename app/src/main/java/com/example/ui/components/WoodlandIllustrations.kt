@@ -223,22 +223,30 @@ fun LessonVisualHeader(
   miniGameType: MiniGameType,
   caption: String,
   modifier: Modifier = Modifier,
+  moduleId: Int? = null,
 ) {
   val woodland = LocalWoodlandColors.current
   val userImageRes: Int? =
-    when (miniGameType) {
-      MiniGameType.GDP_BASKET -> R.drawable.img_mod_1_oak
-      MiniGameType.GDP_PPA_PER_CAPITA -> R.drawable.img_mod_2_ppa
-      MiniGameType.LOG_SCALE_EXPLORER -> R.drawable.img_mod_3_log
-      MiniGameType.INFLATION_THERMOSTAT -> R.drawable.img_mod_4_inflation
-      MiniGameType.ECB_RATES_TRANSMISSION -> R.drawable.img_mod_7_ecb
-      MiniGameType.EXCHANGE_BALANCE_SCALE -> R.drawable.img_mod_6_exchange
-      MiniGameType.INTEREST_ACORN_SIMULATOR,
-      MiniGameType.CAGR_ROLLER_COASTER -> R.drawable.img_mod_7_cagr
-      MiniGameType.BTP_PRICE_YIELD_SEESAW -> R.drawable.img_mod_8_btp
-      MiniGameType.BLACKROCK_ETF_ALLOCATOR -> R.drawable.img_mod_9_blackrock
-      MiniGameType.FORECAST_CONFIDENCE_CONE -> R.drawable.img_mod_12_forecast
-      else -> null
+    when (moduleId) {
+      11 -> R.drawable.img_mod_11_azioni
+      12 -> R.drawable.img_mod_12_diversificazione
+      13 -> R.drawable.img_mod_13_bolle
+      14 -> R.drawable.img_mod_14_pianificazione
+      else ->
+        when (miniGameType) {
+          MiniGameType.GDP_BASKET -> R.drawable.img_mod_1_oak
+          MiniGameType.GDP_PPA_PER_CAPITA -> R.drawable.img_mod_2_ppa
+          MiniGameType.LOG_SCALE_EXPLORER -> R.drawable.img_mod_3_log
+          MiniGameType.INFLATION_THERMOSTAT -> R.drawable.img_mod_4_inflation
+          MiniGameType.ECB_RATES_TRANSMISSION -> R.drawable.img_mod_7_ecb
+          MiniGameType.EXCHANGE_BALANCE_SCALE -> R.drawable.img_mod_6_exchange
+          MiniGameType.INTEREST_ACORN_SIMULATOR,
+          MiniGameType.CAGR_ROLLER_COASTER -> R.drawable.img_mod_7_cagr
+          MiniGameType.BTP_PRICE_YIELD_SEESAW -> R.drawable.img_mod_8_btp
+          MiniGameType.BLACKROCK_ETF_ALLOCATOR -> R.drawable.img_mod_9_blackrock
+          MiniGameType.FORECAST_CONFIDENCE_CONE -> R.drawable.img_mod_12_forecast
+          else -> null
+        }
     }
 
   Column(modifier = modifier.fillMaxWidth()) {
