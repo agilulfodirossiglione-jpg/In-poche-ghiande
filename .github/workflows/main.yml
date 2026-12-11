@@ -2,7 +2,12 @@ name: Build APK
 
 on:
   push:
+    branches:
+      - '**'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -37,3 +42,20 @@ jobs:
         with:
           name: in-poche-ghiande-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="App"
+          APK_PATH="app/build/outputs/apk/debug/app-debug.apk"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK_PATH" --clobber
+            gh release edit "$TAG" --notes "APK aggiornato automaticamente da GitHub Actions (commit ${GITHUB_SHA::7})."
+          else
+            gh release create "$TAG" "$APK_PATH" \
+              --target "${{ github.sha }}" \
+              --title "In Poche Ghiande" \
+              --notes "APK compilato automaticamente da GitHub Actions (commit ${GITHUB_SHA::7})." \
+              --latest
+          fi
